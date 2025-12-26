@@ -1,0 +1,15 @@
+target/
+**/target/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.DS_Store
+logs/
+*.log
+/.vscode/
+/.trae/
+node_modules/
+/.env
+/.env.local

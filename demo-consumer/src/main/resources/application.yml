@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: consumer
+
+dubbo:
+  application:
+    name: consumer
+    qos-enable: true
+    qos-port: 22224
+  consumer:
+    filter: accesslog
+    check: false
+  registry:
+    address: zookeeper://127.0.0.1:2181
+  config-center:
+    address: N/A
+
+demo:
+  routing:
+    default-tag: ""
+  qos:
+    enable: true
+    port: 11111
+server:
+  port: 8090

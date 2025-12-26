@@ -1,0 +1,2 @@
+accesslog=com.example.dubbodemo.common.AccessLogFilter
+
